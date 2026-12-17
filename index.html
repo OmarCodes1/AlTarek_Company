@@ -8,13 +8,18 @@
 
 <title>شركة الطارق | استيراد وتصدير الملح</title>
 
-<!-- ================= CSS ================= -->
 <style>
+
+/* ================= GENERAL ================= */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -51,6 +56,8 @@ nav a:hover {
     color: #e3bd70;
 }
 
+/* ================= HERO ================= */
+
 .hero {
     background: linear-gradient(120deg, #102b46, #315b78);
     color: white;
@@ -73,13 +80,16 @@ nav a:hover {
     background: #d7ad5d;
     color: #102b46;
     padding: 12px 28px;
-    margin-top: 25px;
+    margin-top: 20px;
     border: none;
     border-radius: 6px;
     text-decoration: none;
     font-weight: bold;
     cursor: pointer;
+    font-family: inherit;
 }
+
+/* ================= SECTIONS ================= */
 
 .container {
     width: 88%;
@@ -97,6 +107,8 @@ nav a:hover {
     color: #102b46;
     font-size: 29px;
 }
+
+/* ================= PRODUCTS ================= */
 
 .products {
     display: grid;
@@ -135,6 +147,7 @@ nav a:hover {
     margin-top: 15px;
     border-radius: 5px;
     cursor: pointer;
+    font-family: inherit;
 }
 
 .product button:hover {
@@ -142,10 +155,14 @@ nav a:hover {
     color: #102b46;
 }
 
+/* ================= ABOUT ================= */
+
 .about {
     background: white;
     text-align: center;
 }
+
+/* ================= CART ================= */
 
 .cart {
     background: #eaf0f5;
@@ -170,6 +187,8 @@ nav a:hover {
     cursor: pointer;
     border-radius: 4px;
 }
+
+/* ================= FORM ================= */
 
 form {
     background: white;
@@ -199,16 +218,67 @@ form button {
     min-height: 160px;
 }
 
+/* ================= CONTACT NUMBERS ================= */
+
+.contact-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 15px #00000010;
+}
+
+.contact-card .symbol {
+    font-size: 35px;
+}
+
+.contact-card h3 {
+    color: #102b46;
+    direction: ltr;
+}
+
+.contact-card a {
+    display: inline-block;
+    background: #102b46;
+    color: white;
+    text-decoration: none;
+    padding: 9px 22px;
+    margin-top: 12px;
+    border-radius: 6px;
+}
+
+.contact-card a:hover {
+    background: #d7ad5d;
+    color: #102b46;
+}
+
+/* ================= FOOTER ================= */
+
 footer {
     background: #102b46;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 30px 15px;
 }
 
-footer span {
-    color: #d7ad5d;
+footer p {
+    margin: 5px 0;
 }
+
+footer a {
+    color: #e3bd70;
+    text-decoration: none;
+    direction: ltr;
+    display: inline-block;
+}
+
+footer .footer-numbers {
+    margin-top: 15px;
+    display: grid;
+    gap: 5px;
+}
+
+/* ================= RESPONSIVE ================= */
 
 @media (max-width: 600px) {
 
@@ -229,6 +299,7 @@ footer span {
     .cart-item {
         flex-wrap: wrap;
     }
+
 }
 
 </style>
@@ -295,9 +366,7 @@ footer span {
 
             <h3>ملح الطعام</h3>
 
-            <p>
-                ملح مخصص للاستخدامات الغذائية.
-            </p>
+            <p>ملح مخصص للاستخدامات الغذائية.</p>
 
             <p><strong>السعر: حسب الكمية</strong></p>
 
@@ -314,9 +383,7 @@ footer span {
 
             <h3>الملح الصناعي</h3>
 
-            <p>
-                ملح مخصص للاستخدامات الصناعية.
-            </p>
+            <p>ملح مخصص للاستخدامات الصناعية.</p>
 
             <p><strong>السعر: حسب الكمية</strong></p>
 
@@ -333,9 +400,7 @@ footer span {
 
             <h3>الملح الخشن</h3>
 
-            <p>
-                ملح خشن لمختلف الاستخدامات.
-            </p>
+            <p>ملح خشن لمختلف الاستخدامات.</p>
 
             <p><strong>السعر: حسب الكمية</strong></p>
 
@@ -352,9 +417,7 @@ footer span {
 
             <h3>الملح الناعم</h3>
 
-            <p>
-                ملح ناعم للاستخدامات المتنوعة.
-            </p>
+            <p>ملح ناعم للاستخدامات المتنوعة.</p>
 
             <p><strong>السعر: حسب الكمية</strong></p>
 
@@ -376,9 +439,7 @@ footer span {
     <div class="container">
 
         <div class="section-title">
-
             <h2>من نحن</h2>
-
         </div>
 
         <p>
@@ -398,9 +459,7 @@ footer span {
 <section class="container" id="cart">
 
     <div class="section-title">
-
         <h2>سلة المشتريات</h2>
-
     </div>
 
     <div class="cart">
@@ -410,7 +469,8 @@ footer span {
         </div>
 
         <h3 style="margin-top:20px">
-            عدد المنتجات: <span id="totalItems">0</span>
+            عدد المنتجات:
+            <span id="totalItems">0</span>
         </h3>
 
         <button class="btn" onclick="goToContact()">
@@ -422,17 +482,16 @@ footer span {
 </section>
 
 
-<!-- ================= CONTACT ================= -->
+<!-- ================= CONTACT FORM ================= -->
 
 <section class="container" id="contact">
 
     <div class="section-title">
 
-        <h2>طلب عرض سعر والتواصل</h2>
+        <h2>طلب عرض سعر</h2>
 
         <p>
-            أرسل بياناتك والمنتجات المطلوبة
-            وسنتمكن من تجهيز طلبك.
+            أدخل بياناتك والمنتجات المطلوبة.
         </p>
 
     </div>
@@ -484,17 +543,83 @@ footer span {
 </section>
 
 
+<!-- ================= CONTACT NUMBERS ================= -->
+
+<section class="container">
+
+    <div class="section-title">
+
+        <h2>أرقام التواصل</h2>
+
+        <p>
+            يسعدنا استقبال اتصالاتكم واستفساراتكم.
+        </p>
+
+    </div>
+
+    <div class="products">
+
+        <div class="contact-card">
+            <div class="symbol">📞</div>
+            <h3>01044971371</h3>
+            <a href="tel:01044971371">اتصل الآن</a>
+        </div>
+
+        <div class="contact-card">
+            <div class="symbol">📞</div>
+            <h3>01031133500</h3>
+            <a href="tel:01031133500">اتصل الآن</a>
+        </div>
+
+        <div class="contact-card">
+            <div class="symbol">📞</div>
+            <h3>01227769321</h3>
+            <a href="tel:01227769321">اتصل الآن</a>
+        </div>
+
+        <div class="contact-card">
+            <div class="symbol">📞</div>
+            <h3>01004816809</h3>
+            <a href="tel:01004816809">اتصل الآن</a>
+        </div>
+
+        <div class="contact-card">
+            <div class="symbol">📞</div>
+            <h3>01551066093</h3>
+            <a href="tel:01551066093">اتصل الآن</a>
+        </div>
+
+        <div class="contact-card">
+            <div class="symbol">📞</div>
+            <h3>01285757518</h3>
+            <a href="tel:01285757518">اتصل الآن</a>
+        </div>
+
+    </div>
+
+</section>
+
+
 <!-- ================= FOOTER ================= -->
 
 <footer>
 
     <h3>شركة الطارق</h3>
 
-    <p>
-        لاستيراد وتصدير الملح
-    </p>
+    <p>لاستيراد وتصدير الملح</p>
 
-    <p>
+    <div class="footer-numbers">
+
+        <a href="tel:01044971371">01044971371</a>
+        <a href="tel:01031133500">01031133500</a>
+        <a href="tel:01227769321">01227769321</a>
+        <a href="tel:01004816809">01004816809</a>
+        <a href="tel:01551066093">01551066093</a>
+        <a href="tel:01285757518">01285757518</a>
+
+    </div>
+
+    <p style="margin-top:20px">
         جميع الحقوق محفوظة © 2026
     </p>
 
@@ -506,6 +631,7 @@ footer span {
 <script>
 
 let cart = [];
+
 
 // إضافة منتج للسلة
 
@@ -613,6 +739,84 @@ function submitOrder(event) {
     event.preventDefault();
 
     if (cart.length === 0) {
+
+        alert("يرجى اختيار منتج واحد على الأقل من السلة.");
+
+        return;
+
+    }
+
+    let name = document.getElementById("customerName").value;
+
+    let phone = document.getElementById("customerPhone").value;
+
+    let message = document.getElementById("customerMessage").value;
+
+    let order = "طلب عرض سعر - شركة الطارق\n\n";
+
+    order += "اسم العميل: " + name + "\n";
+
+    order += "رقم الهاتف: " + phone + "\n\n";
+
+    order += "المنتجات المطلوبة:\n";
+
+    cart.forEach(item => {
+
+        order += "- " + item.name + " : " + item.quantity + "\n";
+
+    });
+
+    order += "\nتفاصيل إضافية: " + message;
+
+    document.getElementById("orderText").value = order;
+
+    document.getElementById("orderText").style.display = "block";
+
+    document.getElementById("copyButton").style.display = "block";
+
+    alert("تم تجهيز طلبك. يمكنك نسخ التفاصيل وإرسالها للشركة.");
+
+}
+
+
+// نسخ تفاصيل الطلب
+
+function copyOrder() {
+
+    let text = document.getElementById("orderText");
+
+    text.select();
+
+    text.setSelectionRange(0, 99999);
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        navigator.clipboard.writeText(text.value)
+            .then(() => alert("تم نسخ الطلب بنجاح."))
+            .catch(() => alert("يرجى نسخ النص يدوياً."));
+
+    } else {
+
+        try {
+
+            document.execCommand("copy");
+
+            alert("تم نسخ الطلب.");
+
+        } catch (error) {
+
+            alert("يرجى نسخ النص يدوياً.");
+
+        }
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>(cart.length === 0) {
 
         alert("يرجى اختيار المنتجات أولاً.");
 
