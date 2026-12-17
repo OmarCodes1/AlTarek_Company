@@ -1,0 +1,693 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>شركة الطارق | استيراد وتصدير الملح</title>
+
+<!-- ================= CSS ================= -->
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f5f7fa;
+    color: #263445;
+    line-height: 1.8;
+}
+
+header {
+    background: #102b46;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #e3bd70;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #e3bd70;
+}
+
+.hero {
+    background: linear-gradient(120deg, #102b46, #315b78);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e1eaf1;
+}
+
+.btn {
+    display: inline-block;
+    background: #d7ad5d;
+    color: #102b46;
+    padding: 12px 28px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    color: #102b46;
+    font-size: 29px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.product {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 3px 15px #00000010;
+}
+
+.product .symbol {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.product h3 {
+    color: #102b46;
+    margin-bottom: 8px;
+}
+
+.product p {
+    color: #777;
+    font-size: 14px;
+}
+
+.product button {
+    background: #102b46;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background: #d7ad5d;
+    color: #102b46;
+}
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.cart {
+    background: #eaf0f5;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item button {
+    background: #b43b3b;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 3px 15px #00000010;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+form button {
+    width: 100%;
+}
+
+#orderText {
+    display: none;
+    margin-top: 15px;
+    min-height: 160px;
+}
+
+footer {
+    background: #102b46;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer span {
+    color: #d7ad5d;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        شركة الطارق
+    </div>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#products">المنتجات</a>
+        <a href="#about">من نحن</a>
+        <a href="#cart">السلة 🛒 <span id="cartCount">0</span></a>
+        <a href="#contact">تواصل معنا</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= HOME ================= -->
+
+<section class="hero" id="home">
+
+    <h1>شركة الطارق لاستيراد وتصدير الملح</h1>
+
+    <p>
+        نعمل على توفير منتجات الملح
+        لتلبية احتياجات الأسواق المحلية والدولية.
+    </p>
+
+    <a href="#products" class="btn">
+        استكشف منتجاتنا
+    </a>
+
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="container" id="products">
+
+    <div class="section-title">
+
+        <h2>منتجاتنا</h2>
+
+        <p>
+            مجموعة من منتجات الملح للاستخدامات المختلفة
+        </p>
+
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+
+            <div class="symbol">🧂</div>
+
+            <h3>ملح الطعام</h3>
+
+            <p>
+                ملح مخصص للاستخدامات الغذائية.
+            </p>
+
+            <p><strong>السعر: حسب الكمية</strong></p>
+
+            <button onclick="addToCart('ملح الطعام')">
+                أضف إلى السلة
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="symbol">🏭</div>
+
+            <h3>الملح الصناعي</h3>
+
+            <p>
+                ملح مخصص للاستخدامات الصناعية.
+            </p>
+
+            <p><strong>السعر: حسب الكمية</strong></p>
+
+            <button onclick="addToCart('الملح الصناعي')">
+                أضف إلى السلة
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="symbol">❄️</div>
+
+            <h3>الملح الخشن</h3>
+
+            <p>
+                ملح خشن لمختلف الاستخدامات.
+            </p>
+
+            <p><strong>السعر: حسب الكمية</strong></p>
+
+            <button onclick="addToCart('الملح الخشن')">
+                أضف إلى السلة
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <div class="symbol">⚪</div>
+
+            <h3>الملح الناعم</h3>
+
+            <p>
+                ملح ناعم للاستخدامات المتنوعة.
+            </p>
+
+            <p><strong>السعر: حسب الكمية</strong></p>
+
+            <button onclick="addToCart('الملح الناعم')">
+                أضف إلى السلة
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>من نحن</h2>
+
+        </div>
+
+        <p>
+            شركة الطارق لاستيراد وتصدير الملح،
+            نعمل في مجال تجارة وتوريد الملح،
+            ونسعى إلى بناء علاقات تجارية قوية
+            وتوفير المنتجات وفقاً لمتطلبات العملاء.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CART ================= -->
+
+<section class="container" id="cart">
+
+    <div class="section-title">
+
+        <h2>سلة المشتريات</h2>
+
+    </div>
+
+    <div class="cart">
+
+        <div id="cartItems">
+            <p>السلة فارغة حالياً.</p>
+        </div>
+
+        <h3 style="margin-top:20px">
+            عدد المنتجات: <span id="totalItems">0</span>
+        </h3>
+
+        <button class="btn" onclick="goToContact()">
+            طلب عرض سعر
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="container" id="contact">
+
+    <div class="section-title">
+
+        <h2>طلب عرض سعر والتواصل</h2>
+
+        <p>
+            أرسل بياناتك والمنتجات المطلوبة
+            وسنتمكن من تجهيز طلبك.
+        </p>
+
+    </div>
+
+    <form onsubmit="submitOrder(event)">
+
+        <input
+            type="text"
+            id="customerName"
+            placeholder="الاسم بالكامل"
+            required
+        >
+
+        <input
+            type="tel"
+            id="customerPhone"
+            placeholder="رقم الهاتف"
+            required
+        >
+
+        <textarea
+            id="customerMessage"
+            placeholder="اكتب تفاصيل طلبك والكمية المطلوبة"
+            rows="4"
+        ></textarea>
+
+        <button class="btn" type="submit">
+            تجهيز طلب عرض السعر
+        </button>
+
+        <textarea
+            id="orderText"
+            readonly
+            placeholder="سيظهر ملخص طلبك هنا"
+        ></textarea>
+
+        <button
+            type="button"
+            id="copyButton"
+            class="btn"
+            style="display:none"
+            onclick="copyOrder()"
+        >
+            نسخ تفاصيل الطلب
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>شركة الطارق</h3>
+
+    <p>
+        لاستيراد وتصدير الملح
+    </p>
+
+    <p>
+        جميع الحقوق محفوظة © 2026
+    </p>
+
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+let cart = [];
+
+// إضافة منتج للسلة
+
+function addToCart(productName) {
+
+    let product = cart.find(item => item.name === productName);
+
+    if (product) {
+
+        product.quantity++;
+
+    } else {
+
+        cart.push({
+            name: productName,
+            quantity: 1
+        });
+
+    }
+
+    updateCart();
+
+}
+
+
+// تحديث السلة
+
+function updateCart() {
+
+    let cartItems = document.getElementById("cartItems");
+
+    let total = 0;
+
+    cartItems.innerHTML = "";
+
+    if (cart.length === 0) {
+
+        cartItems.innerHTML = "<p>السلة فارغة حالياً.</p>";
+
+    }
+
+    cart.forEach((item, index) => {
+
+        total += item.quantity;
+
+        cartItems.innerHTML += `
+
+            <div class="cart-item">
+
+                <strong>${item.name}</strong>
+
+                <span>الكمية: ${item.quantity}</span>
+
+                <button onclick="removeItem(${index})">
+                    حذف
+                </button>
+
+            </div>
+
+        `;
+
+    });
+
+    document.getElementById("cartCount").innerText = total;
+
+    document.getElementById("totalItems").innerText = total;
+
+}
+
+
+// حذف منتج من السلة
+
+function removeItem(index) {
+
+    cart.splice(index, 1);
+
+    updateCart();
+
+}
+
+
+// الانتقال إلى نموذج الطلب
+
+function goToContact() {
+
+    if (cart.length === 0) {
+
+        alert("يرجى إضافة منتج واحد على الأقل.");
+
+        return;
+
+    }
+
+    document.getElementById("contact").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+// تجهيز طلب عرض السعر
+
+function submitOrder(event) {
+
+    event.preventDefault();
+
+    if (cart.length === 0) {
+
+        alert("يرجى اختيار المنتجات أولاً.");
+
+        return;
+
+    }
+
+    let name = document.getElementById("customerName").value;
+
+    let phone = document.getElementById("customerPhone").value;
+
+    let message = document.getElementById("customerMessage").value;
+
+    let order = "طلب عرض سعر - شركة الطارق\n\n";
+
+    order += "اسم العميل: " + name + "\n";
+
+    order += "رقم الهاتف: " + phone + "\n\n";
+
+    order += "المنتجات المطلوبة:\n";
+
+    cart.forEach(item => {
+
+        order += "- " + item.name + " : " + item.quantity + "\n";
+
+    });
+
+    order += "\nتفاصيل إضافية: " + message;
+
+    document.getElementById("orderText").value = order;
+
+    document.getElementById("orderText").style.display = "block";
+
+    document.getElementById("copyButton").style.display = "block";
+
+    alert("تم تجهيز طلبك. يمكنك نسخ التفاصيل وإرسالها للشركة.");
+
+}
+
+
+// نسخ تفاصيل الطلب
+
+function copyOrder() {
+
+    let text = document.getElementById("orderText");
+
+    text.select();
+
+    text.setSelectionRange(0, 99999);
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        navigator.clipboard.writeText(text.value)
+            .then(() => alert("تم نسخ الطلب بنجاح."))
+            .catch(() => alert("يرجى نسخ النص يدوياً."));
+
+    } else {
+
+        try {
+
+            document.execCommand("copy");
+
+            alert("تم نسخ الطلب.");
+
+        } catch (error) {
+
+            alert("يرجى نسخ النص يدوياً.");
+
+        }
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
